@@ -1,0 +1,42 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "이치훈"
+  description: "Statistics student — research, papers, talks, and teaching"
+  site-url: "https://chihuni0922.github.io"
+  navbar:
+    pinned: true
+    background: white
+    left:
+      - href: index.qmd
+        text: Home
+      - text: Papers
+        menu:
+          - href: publications.qmd
+            text: Publications
+          - href: manuscripts.qmd
+            text: Manuscripts
+      - href: talks.qmd
+        text: Talks
+      - href: teaching.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: github
+        href: https://github.com/chihuni0922
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 이치훈"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+

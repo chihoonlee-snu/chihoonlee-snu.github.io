@@ -1,0 +1,25 @@
+---
+title: "CV"
+description: "Curriculum vitae"
+---
+
+최종 업데이트: 2026년 9월
+
+[CV PDF 다운로드](files/cv.pdf){.btn .btn-primary}
+
+## Education
+
+**대학교 이름**  
+통계학 전공 · 재학 기간
+
+## Research Interests
+
+Statistical Learning, Causal Inference, Bayesian Statistics, Data Visualization
+
+## Experience
+
+**역할 또는 프로젝트명**  
+기관 · 기간
+
+<!-- files 폴더에 cv.pdf를 넣으면 위 다운로드 버튼이 작동합니다. -->
+

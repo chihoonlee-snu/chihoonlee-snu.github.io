@@ -1,0 +1,18 @@
+---
+title: "Publications"
+description: "Published research"
+---
+
+아직 등록된 출판물이 없습니다.
+
+<!-- 아래 예시를 복사해 논문을 추가하세요.
+
+## 2026
+
+**Paper Title**  
+이치훈, 공동저자  
+*Journal Name*, volume(issue), pages.  
+[Paper](링크) · [Code](링크) · [Data](링크)
+
+-->
+
