@@ -1,40 +1,64 @@
 ---
 title: ""
+description: "Chihoon Lee's personal website"
 page-layout: full
 ---
 
-::: {.home-grid}
-::: {.profile}
-# 이치훈
+::: {.home-page}
+::: {.home-hero}
+::: {.home-copy}
+# Chihoon Lee
 
-**Statistics Student**
+I am currently a third-year Ph.D. student in the Department of Statistics at Seoul National University, advised by Prof. [Sungkyu Jung](https://jung.snu.ac.kr). I received my bachelor's degree from Seoul National University with a double major in mathematics and statistics. I also worked as a research intern under the supervision of Prof. [Hee-seok Oh](https://sites.google.com/site/heeseokoh).
 
-통계학을 공부하며 데이터에서 신뢰할 수 있는 결론을 이끌어내는 방법에 관심이 있습니다. 현재 관심 분야는 통계적 학습, 인과추론, 베이지안 통계입니다.
 
-[GitHub](https://github.com/chihuni0922){.contact-link}
-:::
+My research focuses on developing distribution-free methods for predictive inference, particularly conformal prediction. I am especially interested in applying these methods to realistic settings involving practical challenges such as distribution shift and missing data. I am also broadly interested in modern statistics, including transfer learning and non-Euclidean data analysis, and enjoy learning about new ideas and exploring unfamiliar research areas!
 
-::: {.home-main}
-## Research Interests
 
-- Statistical Learning
-- Causal Inference
-- Bayesian Statistics
-- Data Visualization
 
-## Current Work
-
-현재 진행 중인 연구나 프로젝트를 한두 문장으로 소개하세요. 문제, 사용한 방법, 현재 단계가 드러나면 좋습니다.
-
-## Selected Work
-
-### Project or Paper Title
-
-연구 질문과 핵심 결과를 짧게 설명하세요. [자세히 보기](manuscripts.qmd)
-
-### Data Analysis Project
-
-사용한 데이터와 분석 방법, 가장 중요한 발견을 두세 문장으로 정리하세요. [GitHub 저장소](https://github.com/chihuni0922)
+::: {.contact-links}
+[GitHub](https://github.com/chihoonlee-snu){.contact-link} · [LinkedIn](https://www.linkedin.com/in/chihoon-lee-714270330/){.contact-link} · [Google Scholar](https://scholar.google.com/citations?user=iAWNMiUAAAAJ&hl=en){.contact-link}
 :::
 :::
 
+::: {.home-photo}
+
+![](files/profile.jpg){.profile-photo}
+
+:::
+:::
+
+## News
+
+::: {.home-news}
+- **2026.6** *Predicting current outcomes from historical survey data with weighted conformal prediction* is uploaded in arXiv.
+- **2025.8** *RSFclust: Robust sparse clustering of functional data using quantile curves* was published in *Statistics and Computing*.
+:::
+
+## Selected Publications
+
+::: {.selected-publications}
+
+### RSFclust: Robust sparse clustering of functional data using quantile curves
+
+[Chihoon Lee]{.author-name}, Hee-Seok Oh, Joonpyo Kim  
+*Statistics and Computing*, 35(5), 161, 2025. [Paper](https://link.springer.com/article/10.1007/s11222-025-10694-8) · [Code](https://github.com/chihoonlee-snu/RSFclust)
+:::
+
+## Manuscripts
+
+::: {.selected-publications}
+
+### Predicting current outcomes from historical survey data with weighted conformal prediction
+
+[Chihoon Lee]{.author-name}, Sungkyu Jung, Hyokyoung G. Hong  
+*Under review*, 2026. arXiv:2606.10563. [Preprint](https://arxiv.org/abs/2606.10563) · [Code](https://github.com/chihoonlee-snu/DA-WCP)
+
+
+### Conformalized projection intervals for downstream functionals of partially observed matrices
+
+[Chihoon Lee]{.author-name}, Kyoowon Kim, Sungkyu Jung  
+*Manuscript*, 2026.
+
+:::
+:::

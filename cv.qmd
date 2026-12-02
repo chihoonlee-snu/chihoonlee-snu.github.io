@@ -1,25 +1,44 @@
 ---
 title: "CV"
-description: "Curriculum vitae"
+description: "Curriculum vitae of Chihoon Lee"
 ---
 
-최종 업데이트: 2026년 9월
+My curriculum vitae will be available here soon.
 
-[CV PDF 다운로드](files/cv.pdf){.btn .btn-primary}
+<!--
+To publish a downloadable CV:
+1. Save the PDF as files/cv.pdf.
+2. Remove the comment markers around the button below.
+
+[Download CV](files/cv.pdf){.btn .btn-primary}
+-->
 
 ## Education
 
-**대학교 이름**  
-통계학 전공 · 재학 기간
+<!-- Replace the examples below with your details.
+
+**Degree or Program in Statistics**  
+University Name · City, Country · Expected YYYY
+
+-->
+
+Education details will be added soon.
 
 ## Research Interests
 
-Statistical Learning, Causal Inference, Bayesian Statistics, Data Visualization
+Statistical Learning, Causal Inference, Bayesian Statistics, and Data Visualization
 
 ## Experience
 
-**역할 또는 프로젝트명**  
-기관 · 기간
+<!-- Copy this template for each role or project.
 
-<!-- files 폴더에 cv.pdf를 넣으면 위 다운로드 버튼이 작동합니다. -->
+**Role or Project Title**  
+Organization · Month YYYY–Month YYYY
+
+- Describe your responsibility or contribution.
+- Add a measurable result when possible.
+
+-->
+
+Experience details will be added soon.
 

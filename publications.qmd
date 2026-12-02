@@ -1,18 +1,25 @@
 ---
 title: "Publications"
-description: "Published research"
+description: "Published research by Chihoon Lee"
 ---
 
-아직 등록된 출판물이 없습니다.
 
-<!-- 아래 예시를 복사해 논문을 추가하세요.
+
+## 2025
+
+**RSFclust: Robust sparse clustering of functional data using quantile curves**  
+[Chihoon Lee]{.author-name}, Hee-Seok Oh, Joonpyo Kim
+*Statistics and Computing*, 35(5), 161, 2025.  
+[Paper](https://link.springer.com/article/10.1007/s11222-025-10694-8) · [Code](https://github.com/chihoonlee-snu/RSFclust) · 
+
+<!-- Copy this template for each publication and keep the newest year first.
 
 ## 2026
 
 **Paper Title**  
-이치훈, 공동저자  
-*Journal Name*, volume(issue), pages.  
-[Paper](링크) · [Code](링크) · [Data](링크)
+[Chihoon Lee]{.author-name}, Coauthor Name  
+*Journal Name*, volume(issue), pages, year.  
+[Paper](https://example.com) · [Code](https://github.com/example) · [Data](https://example.com)
 
 -->
 

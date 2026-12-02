@@ -1,23 +1,61 @@
-# chihuni0922.github.io
+# Chihoon Lee's Personal Website
 
-Quarto로 만든 개인 연구 홈페이지입니다.
+This repository contains a personal academic website built with [Quarto](https://quarto.org/) and published with GitHub Pages.
 
-## 터미널 없이 수정하기
+## Quick editing workflow
 
-1. RStudio에서 이 폴더의 파일을 엽니다.
-2. 원하는 `.qmd` 파일을 Visual 모드에서 수정합니다.
-3. **Render Website**를 누릅니다.
-4. GitHub Desktop에서 변경사항을 Commit하고 **Push origin**을 누릅니다.
+1. Open `chihuni0922.github.io.Rproj` in RStudio.
+2. Open the relevant `.qmd` file and switch to **Visual** mode if you prefer a word-processor-style editor.
+3. Edit the text, save the file, and click **Render Website**.
+4. Open the generated pages in the `docs` folder and check them.
+5. In GitHub Desktop, write a short summary, click **Commit to main**, and then click **Push origin**.
 
-GitHub 저장소의 Pages 설정은 `main` 브랜치의 `/docs` 폴더를 사용하도록 지정합니다.
+GitHub Pages should be configured to publish from the `main` branch and the `/docs` folder.
 
-## 처음 바꿀 곳
+## Where to make changes
 
-- `_quarto.yml`: 이름, 메뉴, GitHub 주소
-- `index.qmd`: 소개, 관심 분야, 대표 작업
-- `publications.qmd`, `manuscripts.qmd`: 논문
-- `talks.qmd`: 발표
-- `teaching.qmd`: 강의
-- `cv.qmd`: 이력 사항
-- `files/cv.pdf`: 다운로드할 CV PDF
+| File | What it controls |
+|---|---|
+| `_quarto.yml` | Site title, description, navigation, profile link, footer, and public URL |
+| `index.qmd` | Homepage introduction, research interests, and featured links |
+| `research.qmd` | Publications and manuscripts on one page |
+| `talks.qmd` | Talks and presentations |
+| `teaching.qmd` | Teaching experience and materials |
+| `cv.qmd` | CV page |
+| `files/cv.pdf` | Downloadable CV file |
+| `files/profile.jpg` | Homepage profile photo |
+| `styles.css` | Colors, typography, spacing, and mobile layout |
 
+Each content page contains a hidden, copy-ready example. Open the file in Source mode to see the text between `<!--` and `-->`, copy it, remove the comment markers, and replace the example details.
+
+For more detailed instructions, see [`EDITING_GUIDE.md`](EDITING_GUIDE.md).
+
+## Preview from a terminal
+
+If Quarto is available in your terminal, run:
+
+```powershell
+quarto preview
+```
+
+The browser preview refreshes automatically when you save a file. Press `Ctrl+C` in the terminal to stop the preview.
+
+## Build the publishable site
+
+```powershell
+quarto render
+```
+
+Quarto writes the publishable website to `docs`. Commit both the source files and the updated `docs` folder.
+
+## First-time GitHub Pages setup
+
+1. Open the repository on GitHub.
+2. Select **Settings** → **Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select the `main` branch and `/docs` folder, then click **Save**.
+5. Wait a few minutes for the first deployment and open the URL shown on the Pages settings screen.
+
+This repository should be named `chihoonlee-snu.github.io`. Its public address is:
+
+`https://chihoonlee-snu.github.io/`

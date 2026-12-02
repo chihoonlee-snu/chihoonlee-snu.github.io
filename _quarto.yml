@@ -1,23 +1,27 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - index.qmd
+    - research.qmd
+    - talks.qmd
+    - teaching.qmd
+    - cv.qmd
 
 website:
-  title: "이치훈"
-  description: "Statistics student — research, papers, talks, and teaching"
-  site-url: "https://chihuni0922.github.io"
+  title: "Chihoon Lee"
+  description: "Statistics student interested in statistical learning, causal inference, and Bayesian statistics"
+  site-url: "https://chihoonlee-snu.github.io"
+  repo-url: "https://github.com/chihoonlee-snu/chihoonlee-snu.github.io"
+  repo-actions: [source]
   navbar:
     pinned: true
-    background: white
+    background: "#1f4d3a"
     left:
       - href: index.qmd
         text: Home
-      - text: Papers
-        menu:
-          - href: publications.qmd
-            text: Publications
-          - href: manuscripts.qmd
-            text: Manuscripts
+      - href: research.qmd
+        text: Research
       - href: talks.qmd
         text: Talks
       - href: teaching.qmd
@@ -26,17 +30,23 @@ website:
         text: CV
     right:
       - icon: github
-        href: https://github.com/chihuni0922
-        aria-label: GitHub
+        href: https://github.com/chihoonlee-snu
+        aria-label: GitHub profile
+      - icon: linkedin
+        href: https://www.linkedin.com/in/chihoon-lee-714270330/
+        aria-label: LinkedIn profile
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=iAWNMiUAAAAJ&hl=en
+        aria-label: Google Scholar profile
   page-footer:
-    left: "© 2026 이치훈"
+    left: "© 2026 Chihoon Lee"
     right: "Built with Quarto"
 
 format:
   html:
+    lang: en
     theme: cosmo
     css: styles.css
     toc: false
     smooth-scroll: true
     link-external-newwindow: true
-

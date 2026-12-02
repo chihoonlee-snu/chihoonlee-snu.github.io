@@ -1,0 +1,46 @@
+---
+title: "Research"
+---
+
+## Selected Publications
+
+### RSFclust: Robust sparse clustering of functional data using quantile curves
+
+[Chihoon Lee]{.author-name}, Hee-Seok Oh, Joonpyo Kim\
+*Statistics and Computing*, 35(5), 161, 2025.  [Paper](https://link.springer.com/article/10.1007/s11222-025-10694-8) · [Code](https://github.com/chihoonlee-snu/RSFclust) 
+
+<!-- Copy this template for each publication and keep the newest year first.
+
+### 2026
+
+**Paper Title**  
+[Chihoon Lee]{.author-name}, Coauthor Name  
+*Journal Name*, volume(issue), pages, year.  
+[Paper](https://example.com) · [Code](https://github.com/example) · [Data](https://example.com)
+
+-->
+
+## Manuscripts
+
+### Predicting current outcomes from historical survey data with weighted conformal prediction
+
+[Chihoon Lee]{.author-name}, Sungkyu Jung, Hyokyoung G. Hong  
+*Under review*, 2026. arXiv:2606.10563. [Preprint](https://arxiv.org/abs/2606.10563) · [Code](https://github.com/chihoonlee-snu/DA-WCP)
+
+### Conformalized projection intervals for downstream functionals of partially observed matrices
+
+[Chihoon Lee]{.author-name}, Kyoowon Kim, Sungkyu Jung\
+*Manuscript*, 2026.
+
+<!-- Copy this template for each manuscript.
+
+### Paper Title
+
+[Chihoon Lee]{.author-name}, Coauthor Name  
+Working paper, 2026.
+
+Summarize the research question, method, and main finding in two or three sentences.
+
+[Preprint](https://example.com) · [Code](https://github.com/example) · [Slides](https://example.com)
+
+-->
