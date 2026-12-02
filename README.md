@@ -24,9 +24,9 @@ GitHub Pages should be configured to publish from the `main` branch and the `/do
 | `cv.qmd` | CV page |
 | `files/cv.pdf` | Downloadable CV file |
 | `files/profile.jpg` | Homepage profile photo |
-| `styles.css` | Colors, typography, spacing, and mobile layout |
+| `site-v2.css` | Colors, typography, spacing, and mobile layout |
 
-Each content page contains a hidden, copy-ready example. Open the file in Source mode to see the text between `<!--` and `-->`, copy it, remove the comment markers, and replace the example details.
+Some pages contain hidden examples between `<!--` and `-->`. Edit source pages, then commit both the source and any updates under `docs`, including `docs/site-v2.css`.
 
 For more detailed instructions, see [`EDITING_GUIDE.md`](EDITING_GUIDE.md).
 

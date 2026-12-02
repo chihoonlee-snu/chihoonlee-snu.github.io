@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - files/cv.pdf
   render:
     - index.qmd
     - research.qmd
@@ -10,7 +12,7 @@ project:
 
 website:
   title: "Chihoon Lee"
-  description: "Statistics student interested in statistical learning, causal inference, and Bayesian statistics"
+  description: "Chihoon Lee, Ph.D. student in Statistics at Seoul National University, working on conformal prediction and non-Euclidean data analysis"
   site-url: "https://chihoonlee-snu.github.io"
   repo-url: "https://github.com/chihoonlee-snu/chihoonlee-snu.github.io"
   repo-actions: [source]
@@ -46,7 +48,7 @@ format:
   html:
     lang: en
     theme: cosmo
-    css: styles.css
+    css: site-v2.css
     toc: false
     smooth-scroll: true
     link-external-newwindow: true

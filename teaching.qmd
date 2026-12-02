@@ -3,7 +3,27 @@ title: "Teaching"
 description: "Teaching experience and materials by Chihoon Lee"
 ---
 
-No teaching activities are listed yet.
+All courses were taught at Seoul National University.
+
+## 2025
+
+### The World of Uncertainty and Statistics (C40.108)
+
+*Fall 2025.* Mentored undergraduate students in fundamental statistical concepts and their applications.
+
+### Regression Analysis and Lab (326.313)
+
+*Spring 2025.* Led R lab sessions and mentored undergraduate students in regression analysis.
+
+## 2024
+
+### Statistics (English) (033.019)
+
+*Fall 2024.* Assisted in teaching introductory statistics in English to international undergraduate students.
+
+### Research Methods and Statistics (M2480.002400)
+
+*Spring 2024.* Assisted in teaching causal inference, hypothesis testing, and regression analysis to graduate students from several departments, and taught R programming.
 
 <!-- Copy this template for each course or teaching role.
 

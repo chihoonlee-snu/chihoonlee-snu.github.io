@@ -12,7 +12,7 @@ This guide is designed for routine updates without changing the site's layout.
 
 ## Update the homepage
 
-Open `index.qmd` and edit only the text inside the `profile` and `home-main` sections. Keep the lines beginning with `:::` because they control the page layout.
+Open `index.qmd` and edit the text inside the `home-copy` section. Keep the lines beginning with `:::` because they control the page layout.
 
 ## Add or replace the profile photo
 
@@ -20,8 +20,7 @@ Open `index.qmd` and edit only the text inside the `profile` and `home-main` sec
 2. Rename the file to `profile.jpg` and place it in the `files` folder.
 3. Open `index.qmd` in Source mode.
 4. Find the line containing `![Portrait of Chihoon Lee](files/profile.jpg){.profile-photo}`.
-5. Remove the surrounding `<!--` and `-->` comment markers.
-6. Render the website and check the crop. The photo is displayed as a circle; adjust `object-position` in `styles.css` if the face is not centered.
+5. Render the website and check the crop. The portrait appears on the right at 228 px on wider screens and stacks on narrow screens. Adjust `object-position` in `site-v2.css` if the face is not centered.
 
 To replace the photo later, overwrite `files/profile.jpg` with the new image and render the website again.
 
@@ -35,7 +34,7 @@ Open `research.qmd`. Publications and manuscripts are maintained together on thi
 
 ### Add a publication
 
-Under `## Publications`, remove the sentence saying that no publications are listed, and add:
+Under `## Selected Publications`, add a new entry:
 
 ```markdown
 ### 2026
@@ -50,7 +49,7 @@ Use two spaces at the end of a line when you want a line break.
 
 ### Add a manuscript
 
-Under `## Manuscripts`, remove the empty-state sentence, and add:
+Under `## Manuscripts`, add a new entry:
 
 ```markdown
 ### Paper Title
@@ -65,7 +64,7 @@ Summarize the research question, method, and main finding in two or three senten
 
 ## Add a talk
 
-Open `talks.qmd`, remove the empty-state sentence, and add:
+Open `talks.qmd` and add an entry under the relevant year:
 
 ```markdown
 ## 2026
@@ -77,7 +76,7 @@ Event or Seminar Name · City, Country · Month Day, 2026
 
 ## Add teaching experience
 
-Open `teaching.qmd`, remove the empty-state sentence, and add:
+Open `teaching.qmd` and add an entry under the relevant year:
 
 ```markdown
 ## Teaching Experience
@@ -93,8 +92,8 @@ Briefly describe your responsibilities and the topics you taught.
 1. Export your CV as a PDF named `cv.pdf`.
 2. Place it in the `files` folder.
 3. Open `cv.qmd`.
-4. Remove the `<!--` and `-->` comment markers surrounding the download button.
-5. Replace the placeholder education and experience text with your details.
+4. Leave the existing download link in place. The web CV is maintained separately in `cv.qmd`; update it when the PDF changes.
+5. Render the site, check `docs/files/cv.pdf`, and commit and push the source files and the regenerated `docs` folder.
 
 ## Final review checklist
 

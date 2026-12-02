@@ -5,12 +5,18 @@ description: "Published research by Chihoon Lee"
 
 
 
+## 2027
+
+**Conformalized Projection Intervals for Downstream Functionals of Partially Observed Matrices**  
+[Chihoon Lee]{.author-name}, Kyoowon Kim, Sungkyu Jung  
+Accepted to the *AAAI Conference on Artificial Intelligence (AAAI-27)*.
+
 ## 2025
 
 **RSFclust: Robust sparse clustering of functional data using quantile curves**  
-[Chihoon Lee]{.author-name}, Hee-Seok Oh, Joonpyo Kim
-*Statistics and Computing*, 35(5), 161, 2025.  
-[Paper](https://link.springer.com/article/10.1007/s11222-025-10694-8) · [Code](https://github.com/chihoonlee-snu/RSFclust) · 
+[Chihoon Lee]{.author-name}, Hee-Seok Oh, Joonpyo Kim  
+*Statistics and Computing*, 35(5), Article 161, 2025.  
+[Paper](https://doi.org/10.1007/s11222-025-10694-8) · [Code](https://github.com/chihoonlee-snu/RSFclust)
 
 <!-- Copy this template for each publication and keep the newest year first.
 

@@ -113,12 +113,13 @@ a:focus-visible,
 
 .home-photo:empty { display: none; }
 
-/* Align the portrait with the first introduction paragraph, below the name. */
-.home-photo { margin-top: 3.58rem; }
+/* Align the desktop portrait with the opening paragraph, below the name. */
+.home-photo { margin-top: 3.58rem; justify-self: end; max-width: 100%; }
 
 .profile-photo {
   display: block;
   width: 228px;
+  max-width: 100%;
   aspect-ratio: 4 / 5;
   margin: 0;
   border-radius: 10px;
@@ -213,6 +214,7 @@ a:focus-visible,
   .home-photo {
     grid-row: 1;
     margin-top: 0;
+    justify-self: start;
   }
   .profile-photo { width: 192px; }
   .home-copy h1 { font-size: 1.9rem; }

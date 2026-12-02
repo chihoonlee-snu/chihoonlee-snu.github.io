@@ -3,7 +3,18 @@ title: "Talks"
 description: "Talks and presentations by Chihoon Lee"
 ---
 
-No talks are listed yet.
+## 2026
+
+**Talk** · Predicting current outcomes from historical survey data with weighted conformal prediction  
+SNU–NCI Workshop on Statistical Innovation in Biomedical Research · Seoul, Korea · July 2026
+
+**Talk** · Predicting current outcomes from historical survey data with weighted conformal prediction  
+Institute of Mathematical Statistics Asia Pacific Rim Meeting (IMS-APRM) 2026 · Hong Kong · June 2026
+
+## 2025
+
+**Poster** · Conformal Prediction in Survey Data with Distributional Shift Over Time  
+The Korean Statistical Society (KSS) Summer Conference · Gyeongju, Korea · June 2025
 
 <!-- Copy this template for each talk and keep the newest talk first.
 

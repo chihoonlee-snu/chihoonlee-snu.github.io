@@ -2,7 +2,18 @@
 title: "Research"
 ---
 
+## Research Interests
+
+I develop distribution-free methods for predictive inference, especially conformal prediction under distribution shift and missingness. My applications include complex surveys and multi-omics data. I also study statistical inference for non-Euclidean data, with ongoing work on gene trees.
+
 ## Selected Publications
+
+### Conformalized Projection Intervals for Downstream Functionals of Partially Observed Matrices
+
+[Chihoon Lee]{.author-name}, Kyoowon Kim, Sungkyu Jung  
+Accepted to the *AAAI Conference on Artificial Intelligence (AAAI-27)*, 2027.
+
+We develop distribution-free confidence intervals for quantities computed from partially observed matrices, such as differences in mean ratings across user groups.
 
 ### RSFclust: Robust sparse clustering of functional data using quantile curves
 
@@ -27,10 +38,18 @@ title: "Research"
 [Chihoon Lee]{.author-name}, Sungkyu Jung, Hyokyoung G. Hong  
 *Under review*, 2026. arXiv:2606.10563. [Preprint](https://arxiv.org/abs/2606.10563) · [Code](https://github.com/chihoonlee-snu/DA-WCP)
 
-### Conformalized projection intervals for downstream functionals of partially observed matrices
+## Research Experience
 
-[Chihoon Lee]{.author-name}, Kyoowon Kim, Sungkyu Jung\
-*Manuscript*, 2026.
+**Graduate Researcher, Statistical Learning Theory Lab** · Seoul National University · 2024–present  
+Advisor: Prof. Sungkyu Jung
+
+- Developed conformal methods for valid population-level prediction across survey waves, accounting for temporal distribution shift and complex survey sampling.
+- Develop statistical methods for tree-valued and other non-Euclidean data.
+
+**Undergraduate Research Intern, Multiscale Methods in Statistics Lab** · Seoul National University · May–December 2023  
+Advisor: Prof. Hee-Seok Oh
+
+- Developed RSFclust, a robust sparse clustering method for functional data based on quantile curves and functional principal component analysis (FPCA), leading to a first-author publication in *Statistics and Computing*.
 
 <!-- Copy this template for each manuscript.
 

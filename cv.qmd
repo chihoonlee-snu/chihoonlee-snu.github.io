@@ -3,42 +3,72 @@ title: "CV"
 description: "Curriculum vitae of Chihoon Lee"
 ---
 
-My curriculum vitae will be available here soon.
+**Chihoon Lee**  
+Department of Statistics, Seoul National University  
+[Email](mailto:chihuni0922@snu.ac.kr) · [GitHub](https://github.com/chihoonlee-snu)
 
-<!--
-To publish a downloadable CV:
-1. Save the PDF as files/cv.pdf.
-2. Remove the comment markers around the button below.
+*Last updated: December 2026*
 
-[Download CV](files/cv.pdf){.btn .btn-primary}
--->
-
-## Education
-
-<!-- Replace the examples below with your details.
-
-**Degree or Program in Statistics**  
-University Name · City, Country · Expected YYYY
-
--->
-
-Education details will be added soon.
+[Download CV (PDF)](files/cv.pdf){.btn .btn-primary}
 
 ## Research Interests
 
-Statistical Learning, Causal Inference, Bayesian Statistics, and Data Visualization
+My research focuses on distribution-free predictive inference, particularly conformal prediction under distribution shift and missingness, with applications to surveys and multi-omics data. I also study non-Euclidean data analysis, with ongoing work on statistical inference using gene trees.
 
-## Experience
+## Education
 
-<!-- Copy this template for each role or project.
+**Seoul National University** · 2024–present  
+Ph.D. student in Statistics; Advisor: Prof. Sungkyu Jung. GPA: 4.3/4.3.
 
-**Role or Project Title**  
-Organization · Month YYYY–Month YYYY
+**Seoul National University** · 2020–2024  
+B.S. in Statistics and Mathematics, *summa cum laude*. GPA: 4.04/4.3.
 
-- Describe your responsibility or contribution.
-- Add a measurable result when possible.
+**Daejeon Science High School** · 2017–2020  
+GPA: 4.28/4.3. Received the highest graduation honor.
 
--->
+## Publications and Preprints
 
-Experience details will be added soon.
+- **Lee, C.**, Kim, K., & Jung, S. (2027). “Conformalized Projection Intervals for Downstream Functionals of Partially Observed Matrices.” Accepted to the *AAAI Conference on Artificial Intelligence (AAAI-27)*.
+- **Lee, C.**, Jung, S., & Hong, H. G. (2026). “Predicting current outcomes from historical survey data with weighted conformal prediction.” *arXiv preprint*, [arXiv:2606.10563](https://arxiv.org/abs/2606.10563) (under review).
+- **Lee, C.**, Oh, H.-S., & Kim, J. (2025). “RSFclust: Robust sparse clustering of functional data using quantile curves.” *Statistics and Computing*, 35(5), Article 161. [DOI](https://doi.org/10.1007/s11222-025-10694-8).
 
+## Research Experience
+
+**Graduate Researcher, Statistical Learning Theory Lab** · 2024–present  
+Seoul National University; Advisor: Prof. Sungkyu Jung.
+
+- Developed conformal prediction methods for valid population-level predictions across survey waves, accounting for temporal distribution shift and complex survey sampling.
+- Develop statistical methods for non-Euclidean data analysis, with a focus on tree data.
+
+**Undergraduate Research Intern, Multiscale Methods in Statistics Lab** · May–December 2023  
+Seoul National University; Advisor: Prof. Hee-Seok Oh.
+
+- Developed RSFclust using quantile curves and functional principal component analysis (FPCA), resulting in a first-author publication in *Statistics and Computing*.
+
+## Teaching Experience
+
+Seoul National University
+
+- **The World of Uncertainty and Statistics (C40.108)** · Fall 2025. Mentored undergraduate students in fundamental statistical concepts and applications.
+- **Regression Analysis and Lab (326.313)** · Spring 2025. Led R lab sessions and mentored undergraduate students in regression analysis.
+- **Statistics (English) (033.019)** · Fall 2024. Assisted in teaching introductory statistics in English to international undergraduate students.
+- **Research Methods and Statistics (M2480.002400)** · Spring 2024. Assisted in teaching causal inference, hypothesis testing, and regression analysis to graduate students from several departments, and taught R programming.
+
+## Talks & Posters
+
+- **Talk** · Predicting current outcomes from historical survey data with weighted conformal prediction. SNU–NCI Workshop on Statistical Innovation in Biomedical Research · Seoul, Korea · July 2026.
+- **Talk** · Predicting current outcomes from historical survey data with weighted conformal prediction. Institute of Mathematical Statistics Asia Pacific Rim Meeting (IMS-APRM) 2026 · Hong Kong · June 2026.
+- **Poster** · Conformal Prediction in Survey Data with Distributional Shift Over Time. The Korean Statistical Society (KSS) Summer Conference · Gyeongju, Korea · June 2025.
+
+## Honors and Awards
+
+- SNU Scholarship for Future Scholars in Basic Academic Disciplines · March 2024–February 2027
+- Honorable Mention, Poster Paper Award, KSS Summer Conference · July 2025
+- Dean's List, Seoul National University · Spring and Fall 2023
+- Highest Graduation Honor, Daejeon Science High School · February 2020
+- Hanseong Nobel Scholarship · 2018
+
+## Skills & Languages
+
+**Programming:** R, Python  
+**Languages:** Korean (native), English (fluent)

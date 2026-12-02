@@ -4,90 +4,167 @@
     "href": "cv.html",
     "title": "CV",
     "section": "",
-    "text": "My curriculum vitae will be available here soon."
-  },
-  {
-    "objectID": "cv.html#education",
-    "href": "cv.html#education",
-    "title": "CV",
-    "section": "Education",
-    "text": "Education\n\nEducation details will be added soon."
+    "text": "Chihoon Lee\nDepartment of Statistics, Seoul National University\nEmail · GitHub\nLast updated: December 2026\nDownload CV (PDF)"
   },
   {
     "objectID": "cv.html#research-interests",
     "href": "cv.html#research-interests",
     "title": "CV",
     "section": "Research Interests",
-    "text": "Research Interests\nStatistical Learning, Causal Inference, Bayesian Statistics, and Data Visualization"
+    "text": "Research Interests\nMy research focuses on distribution-free predictive inference, particularly conformal prediction under distribution shift and missingness, with applications to surveys and multi-omics data. I also study non-Euclidean data analysis, with ongoing work on statistical inference using gene trees."
   },
   {
-    "objectID": "cv.html#experience",
-    "href": "cv.html#experience",
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
     "title": "CV",
-    "section": "Experience",
-    "text": "Experience\n\nExperience details will be added soon."
+    "section": "Education",
+    "text": "Education\nSeoul National University · 2024–present\nPh.D. student in Statistics; Advisor: Prof. Sungkyu Jung. GPA: 4.3/4.3.\nSeoul National University · 2020–2024\nB.S. in Statistics and Mathematics, summa cum laude. GPA: 4.04/4.3.\nDaejeon Science High School · 2017–2020\nGPA: 4.28/4.3. Received the highest graduation honor."
+  },
+  {
+    "objectID": "cv.html#publications-and-preprints",
+    "href": "cv.html#publications-and-preprints",
+    "title": "CV",
+    "section": "Publications and Preprints",
+    "text": "Publications and Preprints\n\nLee, C., Kim, K., & Jung, S. (2027). “Conformalized Projection Intervals for Downstream Functionals of Partially Observed Matrices.” Accepted to the AAAI Conference on Artificial Intelligence (AAAI-27).\nLee, C., Jung, S., & Hong, H. G. (2026). “Predicting current outcomes from historical survey data with weighted conformal prediction.” arXiv preprint, arXiv:2606.10563 (under review).\nLee, C., Oh, H.-S., & Kim, J. (2025). “RSFclust: Robust sparse clustering of functional data using quantile curves.” Statistics and Computing, 35(5), Article 161. DOI."
+  },
+  {
+    "objectID": "cv.html#research-experience",
+    "href": "cv.html#research-experience",
+    "title": "CV",
+    "section": "Research Experience",
+    "text": "Research Experience\nGraduate Researcher, Statistical Learning Theory Lab · 2024–present\nSeoul National University; Advisor: Prof. Sungkyu Jung.\n\nDeveloped conformal prediction methods for valid population-level predictions across survey waves, accounting for temporal distribution shift and complex survey sampling.\nDevelop statistical methods for non-Euclidean data analysis, with a focus on tree data.\n\nUndergraduate Research Intern, Multiscale Methods in Statistics Lab · May–December 2023\nSeoul National University; Advisor: Prof. Hee-Seok Oh.\n\nDeveloped RSFclust using quantile curves and functional principal component analysis (FPCA), resulting in a first-author publication in Statistics and Computing."
+  },
+  {
+    "objectID": "cv.html#teaching-experience",
+    "href": "cv.html#teaching-experience",
+    "title": "CV",
+    "section": "Teaching Experience",
+    "text": "Teaching Experience\nSeoul National University\n\nThe World of Uncertainty and Statistics (C40.108) · Fall 2025. Mentored undergraduate students in fundamental statistical concepts and applications.\nRegression Analysis and Lab (326.313) · Spring 2025. Led R lab sessions and mentored undergraduate students in regression analysis.\nStatistics (English) (033.019) · Fall 2024. Assisted in teaching introductory statistics in English to international undergraduate students.\nResearch Methods and Statistics (M2480.002400) · Spring 2024. Assisted in teaching causal inference, hypothesis testing, and regression analysis to graduate students from several departments, and taught R programming."
+  },
+  {
+    "objectID": "cv.html#talks-posters",
+    "href": "cv.html#talks-posters",
+    "title": "CV",
+    "section": "Talks & Posters",
+    "text": "Talks & Posters\n\nTalk · Predicting current outcomes from historical survey data with weighted conformal prediction. SNU–NCI Workshop on Statistical Innovation in Biomedical Research · Seoul, Korea · July 2026.\nTalk · Predicting current outcomes from historical survey data with weighted conformal prediction. Institute of Mathematical Statistics Asia Pacific Rim Meeting (IMS-APRM) 2026 · Hong Kong · June 2026.\nPoster · Conformal Prediction in Survey Data with Distributional Shift Over Time. The Korean Statistical Society (KSS) Summer Conference · Gyeongju, Korea · June 2025."
+  },
+  {
+    "objectID": "cv.html#honors-and-awards",
+    "href": "cv.html#honors-and-awards",
+    "title": "CV",
+    "section": "Honors and Awards",
+    "text": "Honors and Awards\n\nSNU Scholarship for Future Scholars in Basic Academic Disciplines · March 2024–February 2027\nHonorable Mention, Poster Paper Award, KSS Summer Conference · July 2025\nDean’s List, Seoul National University · Spring and Fall 2023\nHighest Graduation Honor, Daejeon Science High School · February 2020\nHanseong Nobel Scholarship · 2018"
+  },
+  {
+    "objectID": "cv.html#skills-languages",
+    "href": "cv.html#skills-languages",
+    "title": "CV",
+    "section": "Skills & Languages",
+    "text": "Skills & Languages\nProgramming: R, Python\nLanguages: Korean (native), English (fluent)"
   },
   {
     "objectID": "talks.html",
     "href": "talks.html",
     "title": "Talks",
     "section": "",
-    "text": "No talks are listed yet."
+    "text": "Talk · Predicting current outcomes from historical survey data with weighted conformal prediction\nSNU–NCI Workshop on Statistical Innovation in Biomedical Research · Seoul, Korea · July 2026\nTalk · Predicting current outcomes from historical survey data with weighted conformal prediction\nInstitute of Mathematical Statistics Asia Pacific Rim Meeting (IMS-APRM) 2026 · Hong Kong · June 2026"
+  },
+  {
+    "objectID": "talks.html#section",
+    "href": "talks.html#section",
+    "title": "Talks",
+    "section": "",
+    "text": "Talk · Predicting current outcomes from historical survey data with weighted conformal prediction\nSNU–NCI Workshop on Statistical Innovation in Biomedical Research · Seoul, Korea · July 2026\nTalk · Predicting current outcomes from historical survey data with weighted conformal prediction\nInstitute of Mathematical Statistics Asia Pacific Rim Meeting (IMS-APRM) 2026 · Hong Kong · June 2026"
+  },
+  {
+    "objectID": "talks.html#section-1",
+    "href": "talks.html#section-1",
+    "title": "Talks",
+    "section": "2025",
+    "text": "2025\nPoster · Conformal Prediction in Survey Data with Distributional Shift Over Time\nThe Korean Statistical Society (KSS) Summer Conference · Gyeongju, Korea · June 2025"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Chihoon Lee",
     "section": "",
-    "text": "I am currently a third-year Ph.D. student in the Department of Statistics at Seoul National University, advised by Prof. Sungkyu Jung. I received my bachelor’s degree from Seoul National University with a double major in mathematics and statistics. I also worked as a research intern under the supervision of Prof. Hee-seok Oh.\nMy research focuses on developing distribution-free methods for predictive inference, particularly conformal prediction. I am especially interested in applying these methods to realistic settings involving practical challenges such as distribution shift and missing data. I am also broadly interested in modern statistics, including transfer learning and non-Euclidean data analysis, and enjoy learning about new ideas and exploring unfamiliar research areas!\n\nGitHub · LinkedIn · Google Scholar\n\n\n\n\n\n\n\n\n\n\n2026.6 Predicting current outcomes from historical survey data with weighted conformal prediction is uploaded in arXiv.\n2025.8 RSFclust: Robust sparse clustering of functional data using quantile curves was published in Statistics and Computing.\n\n\n\n\n\n\n\nChihoon Lee, Hee-Seok Oh, Joonpyo Kim\nStatistics and Computing, 35(5), 161, 2025. Paper · Code\n\n\n\n\n\n\n\nChihoon Lee, Sungkyu Jung, Hyokyoung G. Hong\nUnder review, 2026. arXiv:2606.10563. Preprint · Code\n\n\n\nChihoon Lee, Kyoowon Kim, Sungkyu Jung\nManuscript, 2026."
+    "text": "I am a Ph.D. student in the Department of Statistics at Seoul National University, advised by Prof. Sungkyu Jung. I received my B.S. in Statistics and Mathematics, summa cum laude, from Seoul National University. As an undergraduate, I worked with Prof. Hee-Seok Oh on robust clustering methods for functional data.\nMy research focuses on distribution-free predictive inference, particularly conformal prediction. I develop methods for settings with distribution shift and missing data, with applications to surveys and multi-omics data. I also work on non-Euclidean data analysis, including statistical inference with gene trees, and am broadly interested in transfer learning.\n\nEmail · GitHub · LinkedIn · Google Scholar\n\n\n\n\n\n\nPortrait of Chihoon Lee\n\n\n\n\n\n\n\n\n2026.12 Conformalized Projection Intervals for Downstream Functionals of Partially Observed Matrices was accepted to AAAI-27.\n2026.7 Presented our work on weighted conformal prediction at the SNU–NCI Workshop on Statistical Innovation in Biomedical Research.\n2026.6 Posted our weighted conformal prediction preprint on arXiv and presented it at IMS-APRM 2026.\n2025.8 RSFclust: Robust sparse clustering of functional data using quantile curves was published in Statistics and Computing.\n\n\n\n\n\n\n\n\nChihoon Lee, Kyoowon Kim, Sungkyu Jung\nAccepted to the AAAI Conference on Artificial Intelligence (AAAI-27), 2027.\n\n\n\nChihoon Lee, Hee-Seok Oh, Joonpyo Kim\nStatistics and Computing, 35(5), 161, 2025. Paper · Code\n\n\n\n\n\n\n\nChihoon Lee, Sungkyu Jung, Hyokyoung G. Hong\nUnder review, 2026. arXiv:2606.10563. Preprint · Code"
   },
   {
     "objectID": "index.html#news",
     "href": "index.html#news",
     "title": "Chihoon Lee",
     "section": "",
-    "text": "2026.6 Predicting current outcomes from historical survey data with weighted conformal prediction is uploaded in arXiv.\n2025.8 RSFclust: Robust sparse clustering of functional data using quantile curves was published in Statistics and Computing."
+    "text": "2026.12 Conformalized Projection Intervals for Downstream Functionals of Partially Observed Matrices was accepted to AAAI-27.\n2026.7 Presented our work on weighted conformal prediction at the SNU–NCI Workshop on Statistical Innovation in Biomedical Research.\n2026.6 Posted our weighted conformal prediction preprint on arXiv and presented it at IMS-APRM 2026.\n2025.8 RSFclust: Robust sparse clustering of functional data using quantile curves was published in Statistics and Computing."
   },
   {
     "objectID": "index.html#selected-publications",
     "href": "index.html#selected-publications",
     "title": "Chihoon Lee",
     "section": "",
-    "text": "Chihoon Lee, Hee-Seok Oh, Joonpyo Kim\nStatistics and Computing, 35(5), 161, 2025. Paper · Code"
+    "text": "Chihoon Lee, Kyoowon Kim, Sungkyu Jung\nAccepted to the AAAI Conference on Artificial Intelligence (AAAI-27), 2027.\n\n\n\nChihoon Lee, Hee-Seok Oh, Joonpyo Kim\nStatistics and Computing, 35(5), 161, 2025. Paper · Code"
   },
   {
     "objectID": "index.html#manuscripts",
     "href": "index.html#manuscripts",
     "title": "Chihoon Lee",
     "section": "",
-    "text": "Chihoon Lee, Sungkyu Jung, Hyokyoung G. Hong\nUnder review, 2026. arXiv:2606.10563. Preprint · Code\n\n\n\nChihoon Lee, Kyoowon Kim, Sungkyu Jung\nManuscript, 2026."
+    "text": "Chihoon Lee, Sungkyu Jung, Hyokyoung G. Hong\nUnder review, 2026. arXiv:2606.10563. Preprint · Code"
   },
   {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Chihoon Lee, Hee-Seok Oh, Joonpyo Kim\nStatistics and Computing, 35(5), 161, 2025. Paper · Code"
+    "text": "I develop distribution-free methods for predictive inference, especially conformal prediction under distribution shift and missingness. My applications include complex surveys and multi-omics data. I also study statistical inference for non-Euclidean data, with ongoing work on gene trees."
+  },
+  {
+    "objectID": "research.html#research-interests",
+    "href": "research.html#research-interests",
+    "title": "Research",
+    "section": "",
+    "text": "I develop distribution-free methods for predictive inference, especially conformal prediction under distribution shift and missingness. My applications include complex surveys and multi-omics data. I also study statistical inference for non-Euclidean data, with ongoing work on gene trees."
   },
   {
     "objectID": "research.html#selected-publications",
     "href": "research.html#selected-publications",
     "title": "Research",
-    "section": "",
-    "text": "Chihoon Lee, Hee-Seok Oh, Joonpyo Kim\nStatistics and Computing, 35(5), 161, 2025. Paper · Code"
+    "section": "Selected Publications",
+    "text": "Selected Publications\n\nConformalized Projection Intervals for Downstream Functionals of Partially Observed Matrices\nChihoon Lee, Kyoowon Kim, Sungkyu Jung\nAccepted to the AAAI Conference on Artificial Intelligence (AAAI-27), 2027.\nWe develop distribution-free confidence intervals for quantities computed from partially observed matrices, such as differences in mean ratings across user groups.\n\n\nRSFclust: Robust sparse clustering of functional data using quantile curves\nChihoon Lee, Hee-Seok Oh, Joonpyo Kim\nStatistics and Computing, 35(5), 161, 2025. Paper · Code"
   },
   {
     "objectID": "research.html#manuscripts",
     "href": "research.html#manuscripts",
     "title": "Research",
     "section": "Manuscripts",
-    "text": "Manuscripts\n\nPredicting current outcomes from historical survey data with weighted conformal prediction\nChihoon Lee, Sungkyu Jung, Hyokyoung G. Hong\nUnder review, 2026. arXiv:2606.10563. Preprint · Code\n\n\nConformalized projection intervals for downstream functionals of partially observed matrices\nChihoon Lee, Kyoowon Kim, Sungkyu Jung\nManuscript, 2026."
+    "text": "Manuscripts\n\nPredicting current outcomes from historical survey data with weighted conformal prediction\nChihoon Lee, Sungkyu Jung, Hyokyoung G. Hong\nUnder review, 2026. arXiv:2606.10563. Preprint · Code"
+  },
+  {
+    "objectID": "research.html#research-experience",
+    "href": "research.html#research-experience",
+    "title": "Research",
+    "section": "Research Experience",
+    "text": "Research Experience\nGraduate Researcher, Statistical Learning Theory Lab · Seoul National University · 2024–present\nAdvisor: Prof. Sungkyu Jung\n\nDeveloped conformal methods for valid population-level prediction across survey waves, accounting for temporal distribution shift and complex survey sampling.\nDevelop statistical methods for tree-valued and other non-Euclidean data.\n\nUndergraduate Research Intern, Multiscale Methods in Statistics Lab · Seoul National University · May–December 2023\nAdvisor: Prof. Hee-Seok Oh\n\nDeveloped RSFclust, a robust sparse clustering method for functional data based on quantile curves and functional principal component analysis (FPCA), leading to a first-author publication in Statistics and Computing."
   },
   {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "No teaching activities are listed yet."
+    "text": "All courses were taught at Seoul National University."
+  },
+  {
+    "objectID": "teaching.html#section",
+    "href": "teaching.html#section",
+    "title": "Teaching",
+    "section": "2025",
+    "text": "2025\n\nThe World of Uncertainty and Statistics (C40.108)\nFall 2025. Mentored undergraduate students in fundamental statistical concepts and their applications.\n\n\nRegression Analysis and Lab (326.313)\nSpring 2025. Led R lab sessions and mentored undergraduate students in regression analysis."
+  },
+  {
+    "objectID": "teaching.html#section-1",
+    "href": "teaching.html#section-1",
+    "title": "Teaching",
+    "section": "2024",
+    "text": "2024\n\nStatistics (English) (033.019)\nFall 2024. Assisted in teaching introductory statistics in English to international undergraduate students.\n\n\nResearch Methods and Statistics (M2480.002400)\nSpring 2024. Assisted in teaching causal inference, hypothesis testing, and regression analysis to graduate students from several departments, and taught R programming."
   }
 ]
